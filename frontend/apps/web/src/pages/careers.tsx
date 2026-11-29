@@ -112,6 +112,12 @@ const TRACKERS: CareerLink[] = [
       "Community Discord that tracks events like hackathons, residencies, and conferences.",
   },
   {
+    name: "Warwick Tracker",
+    url: "https://warwicktracker.com",
+    description:
+      "Internship tracker built by Warwick students, currently contains more internship listings than Trackr. Also contains spring weeks and grad roles / placements in various countries.",
+  },
+  {
     name: "Trackr",
     url: "https://the-trackr.com/trackers/",
     description:
